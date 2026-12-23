@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Anand Seetharaman — electrical engineering, computer architecture, and hands-on engineering projects.">
-  <meta name="theme-color" content="#101c24">
+  <meta name="theme-color" content="#00274c">
   <title>Anand Seetharaman | Engineer & Founder</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body>
@@ -15,8 +16,9 @@
     <nav class="nav wrap" aria-label="Main navigation">
       <a href="#home" class="brand"><span>Anand Seetharaman</span></a>
       <button class="menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <div class="nav-links" id="nav-links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#hobbies">Beyond work</a><a href="#resume" class="nav-resume">Résumé</a></div>
+      <div class="nav-links" id="nav-links"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#hobbies">Hobbies</a><a href="#resume" class="nav-resume">Résumé</a></div>
     </nav>
+    <div class="wrap theme-bar"><div class="theme-switch" role="group" aria-label="University color theme"><button type="button" data-theme-choice="wolverine" aria-pressed="true">Wolverine</button><button type="button" data-theme-choice="illini" aria-pressed="false">Fighting Illini</button></div></div>
   </header>
   <main id="main">
     <section class="hero wrap" id="home">
@@ -29,7 +31,7 @@
       <div class="timeline">
         <article class="role"><div class="role-media"><img src="assets/short-circuit.png" alt="Short Circuit logo" loading="lazy"></div><div><p class="role-type">Entrepreneurship · Mar 2025–Present</p><h3>Short Circuit LLC</h3><p class="role-title">Founder & CEO</p><p>Educational technology startup connecting students, employers and mentors through hands-on projects. Each includes prepackaged components, instructional materials, virtual support, and certification.</p><p>I oversee vision, strategy, development, operations, marketing, partnerships, finances, and management. I conducted 50 customer discovery interviews, generated $1K+ in revenue from 15 orders, attracted 40 signups within two weeks of launch, and led a team of 20 developing seven hardware kits.</p><a class="text-link" href="https://shortcct.com">Visit Short Circuit</a></div></article>
         <article class="role"><div class="role-media"><img src="assets/fabnav.png" alt="FabNav assistant screenshot" loading="lazy"></div><div><p class="role-type">Research · Summer after senior year</p><h3>Michigan Electric Vehicle Center</h3><p class="role-title">Research Assistant</p><p>Through the Engineering Student Teams Resource Hub, I led a small team building FabNav, an AI assistant that answers student questions about machine usage, process recommendations, safety, and logistics at U-M maker spaces.</p></div></article>
-        <article class="role"><div class="role-media placeholder"><span>RENESAS</span><small>assets/renesas.jpg</small></div><div><p class="role-type">Internship · Summer after junior year</p><h3>Renesas Electronics</h3><p class="role-title">Field Applications Engineering Intern</p><p>Designed an embedded environmental sensing and rotary fan control system.</p><ul><li>Communicated with an environmental sensor using low-level I²C functions and transmitted data over Bluetooth Low Energy.</li><li>Designed a digital BLDC fan control circuit and asynchronous voltage-protected buck regulator sequencer using GreenPAK.</li><li>Documented the project for future engineers.</li></ul></div></article>
+        <article class="role"><div class="role-media"><video src="assets/renesas-project.mp4" controls playsinline preload="metadata" aria-label="Renesas embedded systems project demonstration"></video></div><div><p class="role-type">Internship · Summer after junior year</p><h3>Renesas Electronics</h3><p class="role-title">Field Applications Engineering Intern</p><p>Designed an embedded environmental sensing and rotary fan control system.</p><ul><li>Communicated with an environmental sensor using low-level I²C functions and transmitted data over Bluetooth Low Energy.</li><li>Designed a digital BLDC fan control circuit and asynchronous voltage-protected buck regulator sequencer using GreenPAK.</li><li>Documented the project for future engineers.</li></ul></div></article>
         <article class="role"><div class="role-media"><img src="assets/jlg.jpg" alt="JLG Industries equipment" loading="lazy"></div><div><p class="role-type">Internship · Summer after sophomore year</p><h3>JLG Industries</h3><p class="role-title">Electrical Engineering Intern</p><p>Replaced an analog load stability sensor with a J1939 CAN sensor, reducing wiring, prioritizing messages, and centralizing diagnostics.</p><div class="metrics"><span><b>$54</b> cost reduction per telehandler</span><span><b>1 hr</b> assembly time saved per telehandler</span></div><p>Designed ASOV wiring for the T508 telehandler's diesel engine shutdown protection and created a systems requirements document for the T420 to accelerate testing and debugging.</p></div></article>
         <article class="role"><div class="role-media"><img src="assets/solar-car.png" alt="Michigan Solar Car Team" loading="lazy"></div><div><p class="role-type">Student team · Summer after freshman year</p><h3>Michigan Solar Car Team</h3><p class="role-title">Race Crew Array Engineer</p><p>One of 20 students who built Aevum, a solar-powered electric vehicle driven 3,000 miles from Princeton, New Jersey to Los Angeles, California.</p><ul><li>Streamlined MPPT converter testing.</li><li>Helped build, encapsulate and install the solar array.</li><li>Integrated ECUs into the CAN database for monitoring and debugging.</li></ul></div></article>
       </div>
