@@ -50,4 +50,18 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:var(--t
 .media-fallback{color:var(--muted)}
 .project-media.has-video,.project-media.youtube-media,.project-media.has-video video,.role-media video{background:var(--dark)}
 .footer .eyebrow,.footer .email,.portrait-caption,.strip b{color:var(--bright)}
+.role .role-logo{height:auto;aspect-ratio:4/3;background:#fff;border:1px solid var(--line)}
+.role .role-logo img{width:100%;height:100%;object-fit:contain;padding:0;background:transparent}
+.role .short-circuit-logo{aspect-ratio:1;background:#2c2c2c;border-color:#2c2c2c}
+.role .rv-tech-logo img{padding:6px}
+.role .role-screenshot{height:auto;aspect-ratio:1912/892;background:#00274c;border:1px solid var(--line)}
+.role .role-screenshot img{width:100%;height:100%;object-fit:contain}
+.role .role-portrait-photo{height:auto;aspect-ratio:3/4}
+.role .role-portrait-photo img{width:100%;height:100%;object-fit:contain}
+.project-media.youtube-media{gap:8px;padding:10px;align-items:stretch}
+.youtube-media .video-selector{display:flex;gap:6px}
+.video-selector button{flex:1;padding:6px;border:1px solid var(--theme-border);border-radius:6px;color:#fff;background:transparent;font-size:.86rem;font-weight:650}
+.video-selector button[aria-pressed="true"]{background:var(--theme-action);color:var(--theme-action-text);border-color:transparent}
+.youtube-media iframe{aspect-ratio:16/9;min-height:200px;max-height:250px}
+.youtube-media>a{margin:0}
 @media(max-width:950px){.nav[aria-label="Main navigation"] .menu{display:block}.nav[aria-label="Main navigation"] .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:15px 18px;flex-direction:column;align-items:stretch;z-index:2}.nav[aria-label="Main navigation"] .nav-links.open{display:flex}.nav-links .theme-switch{align-self:flex-start}.nav-links .theme-switch button{padding:7px 12px}}@media(max-width:700px){.nav:not([aria-label="Main navigation"]){flex-wrap:wrap;padding-block:10px;gap:10px}.nav:not([aria-label="Main navigation"]) .theme-switch{width:100%;max-width:350px}.nav:not([aria-label="Main navigation"]) .theme-switch button{flex:1;padding:7px 8px}}
