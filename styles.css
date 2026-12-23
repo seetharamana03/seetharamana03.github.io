@@ -26,9 +26,9 @@
   --theme-action-hover:#943200;--theme-soft:#f6efe9;--theme-tint:#ffe7d9;
   --theme-surface:#e8edf5;--theme-border:#c0c8d7;--theme-focus:#b63d06;
 }
-html{scroll-padding-top:135px}
+html{scroll-padding-top:85px}
 .header{background:var(--paper);border-top:4px solid var(--theme-highlight)}
-.theme-bar{display:flex;justify-content:flex-end;padding:0 0 10px}
+.nav-links{gap:18px}.theme-switch{flex-shrink:0}
 .theme-switch{display:flex;gap:4px;padding:4px;background:var(--theme-soft);border:1px solid var(--line);border-radius:9px}
 .theme-switch button{border:0;border-radius:6px;padding:6px 13px;font-size:.85rem;font-weight:700;color:var(--ink);background:transparent;white-space:nowrap}
 .theme-switch button[aria-pressed="true"]{background:var(--theme-action);color:var(--theme-action-text)}
@@ -50,4 +50,4 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:var(--t
 .media-fallback{color:var(--muted)}
 .project-media.has-video,.project-media.youtube-media,.project-media.has-video video,.role-media video{background:var(--dark)}
 .footer .eyebrow,.footer .email,.portrait-caption,.strip b{color:var(--bright)}
-@media(max-width:700px){.theme-bar{justify-content:center}.nav-links{top:100%;z-index:2}.theme-switch{width:100%;max-width:350px}.theme-switch button{flex:1;padding:7px 8px}}
+@media(max-width:950px){.nav[aria-label="Main navigation"] .menu{display:block}.nav[aria-label="Main navigation"] .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:15px 18px;flex-direction:column;align-items:stretch;z-index:2}.nav[aria-label="Main navigation"] .nav-links.open{display:flex}.nav-links .theme-switch{align-self:flex-start}.nav-links .theme-switch button{padding:7px 12px}}@media(max-width:700px){.nav:not([aria-label="Main navigation"]){flex-wrap:wrap;padding-block:10px;gap:10px}.nav:not([aria-label="Main navigation"]) .theme-switch{width:100%;max-width:350px}.nav:not([aria-label="Main navigation"]) .theme-switch button{flex:1;padding:7px 8px}}
