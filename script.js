@@ -51,6 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
         el.controls = true;
         el.playsInline = true;
         el.preload = 'metadata';
+        el.poster = 'assets/' + p.media.replace(/\.(mp4|webm)$/i, '.jpg');
         el.setAttribute('aria-label', `${p.title} demonstration`);
       } else {
         el.alt = p.title;
