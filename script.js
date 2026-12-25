@@ -42,7 +42,10 @@ document.addEventListener('DOMContentLoaded', () => {
         button.addEventListener('click', () => selectVideo(index));
         controls.append(button);
       });
-      container.append(controls, frame, link);
+      const reel = document.createElement('div');
+      reel.className = 'reel-frame';
+      reel.append(frame);
+      container.append(controls, reel, link);
       selectVideo(0);
     } else if (p.available) {
       const isVideo = /\.(mp4|webm)$/i.test(p.media);
