@@ -16,3 +16,13 @@ const projects = [
   {title:'Custom RISC ISA Toolchain', category:'systems', label:'EECS 370 · Computer organization', summary:'Built an assembler, simulator, linker, and recursive runtime for a custom RISC ISA, supporting instruction encoding, control flow, memory modeling, and stack-based execution.', detail:'Created mutation-tested assembly suites that exposed buggy implementations and verified correctness, error handling, and architectural edge cases.', tags:['ISA','Assembly','Toolchain'], link:'https://github.com/seetharamana03/um_eecs_370', linkLabel:'View repository'},
   {title:'Algorithmic Systems Design', category:'systems', label:'EECS 281 · Data structures & algorithms', summary:'Designed and implemented algorithmic systems using heaps, hash maps, graphs, and balanced trees for large-scale search, optimization, and scheduling under strict performance constraints.', detail:'Used profiling, asymptotic reasoning, pruning, and careful memory management to meet time and space limits and handle complex edge cases.', tags:['Data structures','Algorithms','Optimization'], link:'https://github.com/seetharamana03/um_eecs_281', linkLabel:'View repository'}
 ];
+
+// Keep the complete descriptions available in the expandable project notes.
+const previews = {
+  'Autonomous Donkey Car': 'I helped build a Raspberry Pi car that uses a camera to follow lanes and detect stop signs.',
+  'DC Programmable Load': 'I helped build an Arduino-controlled load that draws a steady current as voltage changes.',
+  'Ball and Beam': 'I built a PID controller that uses ultrasonic feedback to balance a ball on a moving beam.',
+  'Smartwatch': 'I integrated motion sensing, a touchscreen, Wi-Fi and power management into a smartwatch.',
+  'Autonomous Robbery Project': 'I used image and audio processing to guide two RC cars in a pursuit simulation.'
+};
+projects.forEach(project => { project.preview = previews[project.title]; });
