@@ -6,9 +6,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const list = document.getElementById('project-list');
   projects.forEach(p => {
     const card = document.createElement('article'); card.className = 'project'; card.dataset.category = p.category;
-    card.innerHTML = `<div class="project-media ${p.category}"></div><div class="project-body"><p class="role-type">${p.label}</p><h3>${p.title}</h3><p>${p.summary}</p><details><summary>More details</summary><p>${p.detail}</p></details><ul class="tags" aria-label="Technologies">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>${p.link ? `<a class="text-link" href="${p.link}">${p.linkLabel}</a>` : ''}</div>`;
+    card.innerHTML = `<div class="project-media ${p.category}"></div><div class="project-body"><p class="role-type">${p.label}</p><h3>${p.title}</h3><p>${p.summary}</p>${p.detail ? `<details><summary>More details</summary><p>${p.detail}</p></details>` : ''}<ul class="tags" aria-label="Technologies">${p.tags.map(t => `<li>${t}</li>`).join('')}</ul>${p.link ? `<a class="text-link" href="${p.link}">${p.linkLabel}</a>` : ''}</div>`;
     const container = card.querySelector('.project-media');
-    if (p.youtube?.length) {
+    if (p.inProgress) {
+      container.classList.add('coming-soon');
+      container.innerHTML = '<span>Coming soon</span>';
+    } else if (p.youtube?.length) {
       container.classList.add('youtube-media');
       const controls = document.createElement('div');
       controls.className = 'video-selector';
